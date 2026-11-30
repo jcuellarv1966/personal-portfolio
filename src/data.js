@@ -23,7 +23,7 @@ export const personalInfo = [
   ['Especialidad', 'Computación e Informática'],
   ['Ubicación', 'Nuevo Chimbote, Ancash - Perú'],
   ['Experiencia', '24 años'],
-  ['Idioma', 'Español'],
+  ['Idiomas', 'Español, Inglés'],
 ];
 
 export const skillGroups = [
