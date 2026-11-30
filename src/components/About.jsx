@@ -18,7 +18,7 @@ export default function About() {
               Soy un técnico-profesional confiable, flexible a los cambios, comprometido, con alto grado de responsabilidad y honradez, con formación ético-moral y en constante instrucción académica. Domino los paquetes informáticos y tengo facilidad de palabra para dirigirme en público, liderar equipos y trabajar bajo presión de forma proactiva.
             </p>
             <p className="mb-4 text-[15px] text-muted">
-              Me especializo en el <strong className="text-ink">desarrollo de sistemas mecanizados y computarizados</strong> para las áreas contable, personal, logística, ventas y compras, además de sistemas de apoyo a la gerencia en la toma de decisiones. También tengo experiencia en dibujo asistido por computadora con AutoCAD, programación y seguimiento de obras con MS Project y elaboración de partidas presupuestarias con S-10.
+              Me especializo como <strong className="text-ink">Desarrollador Full Stack usando herramientas de Inteligencia Artificial</strong> para las áreas contable, personal, logística, ventas y compras, además de sistemas de apoyo a la gerencia en la toma de decisiones. También tengo experiencia en dibujo asistido por computadora con AutoCAD, programación y seguimiento de obras con MS Project y elaboración de partidas presupuestarias con S-10.
             </p>
             <p className="text-[15px] text-muted">
               Dispuesto a solucionar problemas de alta complejidad siguiendo un esquema de trabajo estructurado, cumpliendo cada tarea con responsabilidad para alcanzar las metas trazadas.
