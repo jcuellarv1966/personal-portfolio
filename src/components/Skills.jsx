@@ -1,4 +1,5 @@
 import SectionHeading from './SectionHeading.jsx';
+import Icon from './Icon.jsx';
 import { skillGroups } from '../data.js';
 
 export default function Skills() {
@@ -17,17 +18,28 @@ export default function Skills() {
             <article
               key={group.title}
               tabIndex="0"
-              className={`reveal group rounded-2xl border p-7 transition-all duration-300 ease-in-out hover:-translate-y-1.5 hover:border-blue-500/50 hover:shadow-xl focus:outline-none focus-within:ring-2 focus-within:ring-blue-500 ${
+              className={`reveal group relative overflow-hidden rounded-2xl border p-7 transition-all duration-300 ease-in-out hover:-translate-y-1.5 hover:border-blue-500/50 hover:shadow-xl focus:outline-none focus-within:ring-2 focus-within:ring-blue-500 ${
                 group.quote
                   ? 'border-blue-500/30 bg-gradient-to-br from-accent/[0.09] to-brand/[0.08]'
                   : 'border-white/10 bg-surface'
               }`}
             >
-              <div className="mb-3.5 text-[28px]">{group.icon}</div>
-              <h3 className="mb-2 font-display text-[17px] font-bold transition-colors duration-200 group-hover:text-blue-400">{group.title}</h3>
-              <p className={`min-h-[42px] text-[13px] text-muted ${group.quote ? 'italic' : ''}`}>{group.text}</p>
-              <div className="mt-4 flex flex-wrap gap-2">
-                {group.tags.map((tag) => <span key={tag} className="tag">{tag}</span>)}
+              <div
+                className="pointer-events-none absolute inset-0 bg-cover bg-center opacity-55 transition-all duration-500 ease-in-out group-hover:scale-105 group-hover:opacity-75"
+                style={{ backgroundImage: `url(${group.image})` }}
+                aria-hidden="true"
+              />
+              <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-surface via-surface/75 to-surface/55" aria-hidden="true" />
+
+              <div className="relative z-10">
+                <div className="mb-4 grid h-11 w-11 place-items-center rounded-xl border border-white/10 bg-white/5 text-accent transition-all duration-300 ease-in-out group-hover:border-blue-500/40 group-hover:bg-blue-500/10 group-hover:text-blue-400">
+                  <Icon name={group.iconName} className="h-6 w-6" strokeWidth={1.6} />
+                </div>
+                <h3 className="mb-2 font-display text-[17px] font-bold transition-colors duration-200 group-hover:text-blue-400">{group.title}</h3>
+                <p className={`min-h-[42px] text-[13px] text-muted ${group.quote ? 'italic' : ''}`}>{group.text}</p>
+                <div className="mt-4 flex flex-wrap gap-2">
+                  {group.tags.map((tag) => <span key={tag} className="tag">{tag}</span>)}
+                </div>
               </div>
             </article>
           ))}
