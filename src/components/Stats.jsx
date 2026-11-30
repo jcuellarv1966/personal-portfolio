@@ -1,0 +1,68 @@
+import { useEffect, useRef, useState } from 'react';
+
+const stats = [
+  { target: 24, label: '+ años de experiencia' },
+  { target: 3, label: 'sistemas desarrollados' },
+  { target: 6, label: '+ instituciones donde dictó clases' },
+  { target: 8, label: '+ organizaciones trabajadas' },
+];
+
+function Counter({ target }) {
+  const [value, setValue] = useState(0);
+  const ref = useRef(null);
+
+  useEffect(() => {
+    const node = ref.current;
+    if (!node) return;
+
+    const run = () => {
+      const duration = 1400;
+      const start = performance.now();
+      const step = (now) => {
+        const progress = Math.min((now - start) / duration, 1);
+        const eased = 1 - Math.pow(1 - progress, 3);
+        setValue(Math.round(target * eased));
+        if (progress < 1) requestAnimationFrame(step);
+      };
+      requestAnimationFrame(step);
+    };
+
+    if (!('IntersectionObserver' in window)) {
+      setValue(target);
+      return;
+    }
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          run();
+          observer.unobserve(node);
+        }
+      },
+      { threshold: 0.5 }
+    );
+    observer.observe(node);
+    return () => observer.disconnect();
+  }, [target]);
+
+  return <strong ref={ref} className="block bg-gradient-to-r from-[#818cf8] to-accent bg-clip-text font-display text-[clamp(30px,4vw,40px)] leading-none text-transparent">{value}</strong>;
+}
+
+export default function Stats() {
+  return (
+    <section className="border-y border-white/10 bg-white/[0.015]" aria-label="Resumen profesional">
+      <div className="container-x reveal grid grid-cols-2 sm:grid-cols-4">
+        {stats.map((stat, index) => (
+          <div
+            key={stat.label}
+            className={`px-4 py-8 text-center sm:py-9 ${
+              index < 2 ? 'border-b border-white/10 sm:border-b-0' : ''
+            } ${index % 2 === 0 ? 'border-r border-white/10 sm:border-r' : ''} ${index === 1 || index === 3 ? 'sm:border-r-0' : ''}`}
+          >
+            <Counter target={stat.target} />
+            <span className="mt-2 block text-[12.5px] text-muted">{stat.label}</span>
+          </div>
+        ))}
+      </div>
+    </section>
+  );
+}
