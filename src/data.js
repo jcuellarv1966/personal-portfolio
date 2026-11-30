@@ -179,6 +179,7 @@ export const projects = [
     client: 'Agroindustrial Chiclín S.A.',
     text: 'Sistema automatizado para estudios económicos y financieros, orientado a apoyar la toma de decisiones de la alta dirección.',
     tags: ['Análisis de sistemas', 'Informes financieros', 'Gerencia'],
+    tech: 'Sistemas de gestión',
   },
   {
     number: '02',
@@ -187,6 +188,7 @@ export const projects = [
     client: 'C.E.P. Pedro Nolasco',
     text: 'Gestión de alumnos, matrículas, control de pensiones y notas académicas en una institución educativa particular.',
     tags: ['Base de datos', 'Matrículas', 'Pensiones'],
+    tech: 'Sistemas de gestión',
   },
   {
     number: '03',
@@ -195,6 +197,7 @@ export const projects = [
     client: 'S&L Representaciones Médicas S.R.Ltda.',
     text: 'Control de almacenes, ventas, compras, cuentas por cobrar y cuentas por pagar para una distribuidora farmacéutica.',
     tags: ['Inventarios', 'Ventas', 'CxC y CxP'],
+    tech: 'Sistemas de gestión',
   },
   {
     number: '04',
@@ -203,6 +206,7 @@ export const projects = [
     client: 'React · Vite · Tailwind CSS',
     text: 'Sitio web profesional publicado con Docker y Nginx en un VPS con Dokploy, con despliegue automático desde GitHub.',
     tags: ['React', 'Vite', 'Tailwind CSS', 'Dokploy'],
+    tech: 'React + Vite',
     link: `${profile.github}/personal-portfolio`,
   },
   {
@@ -212,6 +216,7 @@ export const projects = [
     client: 'React · Vite',
     text: 'Aplicación para gestionar finanzas personales de forma práctica y organizada.',
     tags: ['React', 'Vite', 'Finanzas'],
+    tech: 'React + Vite',
     link: `${profile.github}/app-finance`,
   },
   {
@@ -221,6 +226,7 @@ export const projects = [
     client: 'JavaScript · Ancash, Perú',
     text: 'Plataforma B2B de comercio electrónico que conecta productores agrícolas locales con compradores nacionales e internacionales.',
     tags: ['E-commerce', 'B2B', 'Agroexportaciones'],
+    tech: 'JavaScript',
     link: `${profile.github}/ecommerce-productos-agroexportaciones`,
   },
   {
@@ -230,6 +236,7 @@ export const projects = [
     client: 'React · Vite',
     text: 'Sitio web educativo digital desarrollado con React y Vite.',
     tags: ['React', 'Vite', 'Educación'],
+    tech: 'React + Vite',
     link: `${profile.github}/educa-digital_web-site`,
   },
   {
@@ -239,6 +246,7 @@ export const projects = [
     client: 'CSS',
     text: 'Página de presentación del Edificio Orion, con diseño responsive enfocado en propiedades inmobiliarias.',
     tags: ['HTML', 'CSS', 'Landing page'],
+    tech: 'HTML / CSS',
     link: `${profile.github}/landing-page-edificio-orion`,
   },
   {
@@ -248,6 +256,7 @@ export const projects = [
     client: 'TypeScript',
     text: 'Web institucional de Orion SAC, gestora de inversiones en activos financieros: plataforma MVP con módulos CRM, ERP y SUNAT.',
     tags: ['TypeScript', 'Finanzas', 'Sitio institucional'],
+    tech: 'TypeScript',
     link: `${profile.github}/orion-finance-assets`,
   },
   {
@@ -257,6 +266,7 @@ export const projects = [
     client: 'React · Vite · Tailwind · Supabase',
     text: 'Web institucional, intranet y extranet de Tec Data SAC, gestora de fondos e inversiones financieras.',
     tags: ['React', 'Supabase', 'Intranet', 'Extranet'],
+    tech: 'React + Vite',
     link: `${profile.github}/tecdata-sistema-integral`,
   },
 ];
