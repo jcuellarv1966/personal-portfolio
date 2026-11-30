@@ -16,14 +16,15 @@ export default function Skills() {
           {skillGroups.map((group) => (
             <article
               key={group.title}
-              className={`reveal rounded-2xl border p-7 transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_20px_60px_rgba(0,0,0,0.35)] ${
+              tabIndex="0"
+              className={`reveal group rounded-2xl border p-7 transition-all duration-300 ease-in-out hover:-translate-y-1.5 hover:border-blue-500/50 hover:shadow-xl focus:outline-none focus-within:ring-2 focus-within:ring-blue-500 ${
                 group.quote
-                  ? 'border-accent/20 bg-gradient-to-br from-accent/[0.09] to-brand/[0.08]'
-                  : 'border-white/10 bg-surface hover:border-brand/40'
+                  ? 'border-blue-500/30 bg-gradient-to-br from-accent/[0.09] to-brand/[0.08]'
+                  : 'border-white/10 bg-surface'
               }`}
             >
               <div className="mb-3.5 text-[28px]">{group.icon}</div>
-              <h3 className="mb-2 font-display text-[17px] font-bold">{group.title}</h3>
+              <h3 className="mb-2 font-display text-[17px] font-bold transition-colors duration-200 group-hover:text-blue-400">{group.title}</h3>
               <p className={`min-h-[42px] text-[13px] text-muted ${group.quote ? 'italic' : ''}`}>{group.text}</p>
               <div className="mt-4 flex flex-wrap gap-2">
                 {group.tags.map((tag) => <span key={tag} className="tag">{tag}</span>)}

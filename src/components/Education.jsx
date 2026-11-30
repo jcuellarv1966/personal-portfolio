@@ -16,14 +16,15 @@ export default function Education() {
           {education.map((item) => (
             <article
               key={`${item.year}-${item.title}`}
-              className={`reveal rounded-2xl border p-6 transition-all duration-300 hover:-translate-y-1 hover:border-brand/40 ${
+              tabIndex="0"
+              className={`reveal group rounded-2xl border p-6 transition-all duration-300 ease-in-out hover:-translate-y-1.5 hover:border-blue-500/50 hover:shadow-xl focus:outline-none focus-within:ring-2 focus-within:ring-blue-500 ${
                 item.main
-                  ? 'border-brand/30 bg-gradient-to-r from-brand/[0.14] to-accent/[0.06] sm:col-span-2 lg:col-span-3'
+                  ? 'border-blue-500/30 bg-gradient-to-r from-brand/[0.14] to-accent/[0.06] sm:col-span-2 lg:col-span-3'
                   : 'border-white/10 bg-surface'
               }`}
             >
               <span className="text-[11.5px] font-bold uppercase tracking-widest text-accent">{item.year}</span>
-              <h3 className="mb-2 mt-2.5 font-display text-[16px] font-bold">{item.title}</h3>
+              <h3 className="mb-2 mt-2.5 font-display text-[16px] font-bold transition-colors duration-200 group-hover:text-blue-400">{item.title}</h3>
               <p className="text-[13px] text-muted">{item.place}</p>
             </article>
           ))}

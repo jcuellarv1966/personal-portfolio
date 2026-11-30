@@ -26,10 +26,10 @@ export default function About() {
 
             <div className="mt-8 grid gap-4 sm:grid-cols-2">
               {highlights.map((item) => (
-                <div key={item.title} className="flex items-start gap-3 rounded-2xl border border-white/10 bg-surface p-4">
+                <div key={item.title} tabIndex="0" className="group flex items-start gap-3 rounded-2xl border border-white/10 bg-surface p-4 transition-all duration-300 ease-in-out hover:-translate-y-1.5 hover:border-blue-500/50 hover:shadow-xl focus:outline-none focus-within:ring-2 focus-within:ring-blue-500">
                   <span className="text-xl leading-tight">{item.icon}</span>
                   <div>
-                    <strong className="block text-[13.5px]">{item.title}</strong>
+                    <strong className="block text-[13.5px] transition-colors duration-200 group-hover:text-blue-400">{item.title}</strong>
                     <small className="mt-0.5 block text-[11.5px] text-muted">{item.text}</small>
                   </div>
                 </div>
@@ -38,8 +38,8 @@ export default function About() {
           </div>
 
           <div className="reveal grid gap-[18px]">
-            <div className="card p-6 sm:p-7">
-              <h3 className="mb-5 font-display text-[17px] font-bold">Datos profesionales</h3>
+            <div tabIndex="0" className="group rounded-2xl border border-white/10 bg-surface p-6 transition-all duration-300 ease-in-out hover:-translate-y-1.5 hover:border-blue-500/50 hover:shadow-xl focus:outline-none focus-within:ring-2 focus-within:ring-blue-500 sm:p-7">
+              <h3 className="mb-5 font-display text-[17px] font-bold transition-colors duration-200 group-hover:text-blue-400">Datos profesionales</h3>
               <ul className="grid gap-3.5">
                 {personalInfo.map(([label, value]) => (
                   <li key={label} className="grid gap-0.5 border-b border-white/10 pb-3 last:border-0 last:pb-0">
@@ -49,12 +49,12 @@ export default function About() {
                 ))}
               </ul>
             </div>
-            <div className="rounded-2xl border border-brand/30 bg-gradient-to-br from-brand/15 to-accent/[0.08] p-6 sm:p-7">
-              <h3 className="mb-4 font-display text-[17px] font-bold">Competencias</h3>
+            <div tabIndex="0" className="group rounded-2xl border border-blue-500/30 bg-gradient-to-br from-brand/15 to-accent/[0.08] p-6 transition-all duration-300 ease-in-out hover:-translate-y-1.5 hover:border-blue-500/50 hover:shadow-xl focus:outline-none focus-within:ring-2 focus-within:ring-blue-500 sm:p-7">
+              <h3 className="mb-4 font-display text-[17px] font-bold transition-colors duration-200 group-hover:text-blue-400">Competencias</h3>
               <p className="mb-4 text-[13.5px] text-muted">
                 Capacidad para organizarse, proactividad, relacionamiento a todo nivel y vocación de servicio.
               </p>
-              <a href="./cv.html" className="text-[13px] font-semibold text-accent hover:underline">
+              <a href="./cv.html" className="cursor-pointer text-[13px] font-semibold text-accent transition-colors duration-200 hover:text-blue-400 hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500">
                 Ver / imprimir CV <span>↗</span>
               </a>
             </div>

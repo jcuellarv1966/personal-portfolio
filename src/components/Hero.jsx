@@ -47,17 +47,19 @@ export default function Hero() {
           </div>
         </div>
 
-        <div className="reveal relative max-w-[560px] rounded-3xl border border-white/15 bg-gradient-to-br from-[#181f3c]/95 to-[#0f162a]/95 p-8 shadow-[0_20px_60px_rgba(0,0,0,0.35)] backdrop-blur-md">
+        <div className="reveal group relative max-w-[560px] rounded-3xl border border-white/10 bg-gradient-to-br from-[#181f3c]/95 to-[#0f162a]/95 p-8 shadow-lg backdrop-blur-md transition-all duration-300 ease-in-out hover:-translate-y-1.5 hover:border-blue-500/50 hover:shadow-xl focus-within:ring-2 focus-within:ring-blue-500">
           <div className="flex items-center gap-4 sm:gap-5">
-            <img
-              src={profile.avatar}
-              alt="Foto de perfil de Jorge Eduardo Cuellar Velásquez"
-              width="82"
-              height="82"
-              className="h-[82px] w-[82px] rounded-2xl border-2 border-white/15 object-cover"
-            />
+            <div className="h-[82px] w-[82px] shrink-0 overflow-hidden rounded-2xl ring-2 ring-white/15">
+              <img
+                src={profile.avatar}
+                alt="Foto de perfil de Jorge Eduardo Cuellar Velásquez"
+                width="82"
+                height="82"
+                className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
+              />
+            </div>
             <div>
-              <h2 className="font-display text-[19px] font-bold">Jorge E. Cuellar V.</h2>
+              <h2 className="font-display text-[19px] font-bold transition-colors duration-200 group-hover:text-blue-400">Jorge E. Cuellar V.</h2>
               <p className="text-[12.5px] font-medium text-accent">Especialista en Computación e Informática</p>
             </div>
           </div>
@@ -73,7 +75,7 @@ export default function Hero() {
             href={profile.github}
             target="_blank"
             rel="noreferrer"
-            className="mt-7 inline-flex items-center gap-2.5 text-[13px] text-muted transition-colors hover:text-accent"
+            className="mt-7 inline-flex cursor-pointer items-center gap-2.5 text-[13px] text-muted transition-colors duration-200 hover:text-blue-400 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500"
           >
             <Icon name="github" className="h-[17px] w-[17px]" /> github.com/jcuellarv1966
           </a>
