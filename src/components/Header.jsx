@@ -38,9 +38,11 @@ export default function Header() {
     >
       <nav className="container-x flex min-h-[74px] items-center justify-between gap-6" aria-label="Navegación principal">
         <a href="#inicio" className="flex shrink-0 items-center gap-2.5" onClick={() => setMenuOpen(false)}>
-          <span className="grid h-10 w-10 place-items-center rounded-xl bg-gradient-to-br from-brand to-accent font-display text-xs font-bold tracking-wide text-white shadow-[0_6px_18px_rgba(99,102,241,0.35)]">
-            JECV
-          </span>
+          <img
+            src="./photo.jpg"
+            alt="Jorge Eduardo Cuellar Velásquez"
+            className="h-10 w-10 rounded-xl object-cover shadow-[0_6px_18px_rgba(99,102,241,0.35)] ring-2 ring-white/20"
+          />
           <span className="font-display text-[17px] font-bold">
             Jorge Cuellar<span className="text-accent">.</span>
           </span>
