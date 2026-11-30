@@ -25,11 +25,11 @@ export default function Skills() {
               }`}
             >
               <div
-                className="pointer-events-none absolute inset-0 bg-cover bg-center opacity-55 transition-all duration-500 ease-in-out group-hover:scale-105 group-hover:opacity-75"
+                className="pointer-events-none absolute inset-0 bg-cover bg-center opacity-70 transition-all duration-500 ease-in-out group-hover:scale-105 group-hover:opacity-85"
                 style={{ backgroundImage: `url(${group.image})` }}
                 aria-hidden="true"
               />
-              <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-surface via-surface/75 to-surface/55" aria-hidden="true" />
+              <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-surface via-surface/70 to-surface/40" aria-hidden="true" />
 
               <div className="relative z-10">
                 <div className="mb-4 grid h-11 w-11 place-items-center rounded-xl border border-white/10 bg-white/5 text-accent transition-all duration-300 ease-in-out group-hover:border-blue-500/40 group-hover:bg-blue-500/10 group-hover:text-blue-400">
