@@ -62,11 +62,11 @@ export default function Projects() {
                 className="group relative overflow-hidden rounded-2xl border border-white/10 bg-surface p-7 transition-all duration-300 ease-in-out hover:-translate-y-1.5 hover:border-blue-500/50 hover:shadow-xl focus:outline-none focus-within:ring-2 focus-within:ring-blue-500 sm:p-8"
               >
                 <div
-                  className="pointer-events-none absolute inset-0 bg-cover bg-center opacity-55 transition-all duration-500 ease-in-out group-hover:scale-105 group-hover:opacity-75"
+                  className="pointer-events-none absolute inset-0 bg-cover bg-center opacity-70 transition-all duration-500 ease-in-out group-hover:scale-105 group-hover:opacity-85"
                   style={{ backgroundImage: `url(${project.image})` }}
                   aria-hidden="true"
                 />
-                <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-surface via-surface/65 to-surface/45" aria-hidden="true" />
+                <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-surface via-surface/70 to-surface/40" aria-hidden="true" />
 
                 <div className="relative z-10">
                   <div className="mb-4 flex items-center justify-between">
