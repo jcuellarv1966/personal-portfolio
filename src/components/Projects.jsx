@@ -24,8 +24,8 @@ export default function Projects() {
       <div className="container-x">
         <SectionHeading
           label="04 / Proyectos"
-          title="Proyectos"
-          highlight="destacados"
+          title="Libreria de"
+          highlight="Proyectos"
           subtitle="Sistemas profesionales y repositorios de código abierto, organizados por tecnología."
         />
 
