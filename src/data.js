@@ -3,7 +3,7 @@ export const profile = {
   shortName: 'Jorge Cuellar',
   role: 'Técnico en Computación e Informática · Especialista en sistemas, docencia tecnológica y soluciones digitales',
   location: 'Chimbote, Ancash - Perú',
-  whatsapp: '+51943378708',
+  whatsapp: '+51961862207',
   phone: '+51961862207',
   github: 'https://github.com/jcuellarv1966',
   youtube: 'https://www.youtube.com/@jorgeeduardocuellarvelasqu8448',
