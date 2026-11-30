@@ -15,7 +15,7 @@ function Timeline({ items }) {
       {items.map((item, index) => (
         <article key={`${item.title}-${item.period}`} className="relative mb-5 last:mb-0">
           <span className="absolute -left-[42px] top-6 h-4 w-4 rounded-full border-[3px] border-brand bg-night shadow-[0_0_0_4px_rgba(99,102,241,0.12)]" />
-          <div tabIndex="0" className={`timeline-card reveal group rounded-2xl border border-white/10 bg-surface p-6 duration-700 ease-out transition-all hover:-translate-y-1.5 hover:border-blue-500/50 hover:shadow-xl focus:outline-none focus-within:ring-2 focus-within:ring-blue-500 ${['delay-75', 'delay-150', 'delay-200', 'delay-300'][index % 4]} sm:p-[26px]`}>
+          <div tabIndex="0" className={`timeline-card reveal group rounded-2xl border border-white/10 bg-surface p-6 duration-1000 ease-[cubic-bezier(0.16,1,0.3,1)] transition-all hover:-translate-y-1.5 hover:border-blue-500/50 hover:shadow-xl focus:outline-none focus-within:ring-2 focus-within:ring-blue-500 ${['delay-100', 'delay-200', 'delay-300', 'delay-500'][index % 4]} sm:p-[26px]`}>
             <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
               <h3 className="font-display text-[16.5px] font-bold transition-colors duration-200 group-hover:text-blue-400">{item.title}</h3>
               <span className="whitespace-nowrap text-xs font-semibold text-accent">{item.period}</span>
