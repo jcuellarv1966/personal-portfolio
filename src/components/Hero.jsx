@@ -23,7 +23,7 @@ export default function Hero() {
           </span>
 
           <h1 className="mt-6 font-display text-[clamp(36px,5vw,60px)] font-bold leading-[1.12]">
-            Hola, soy <span className="gradient-text">Jorge Eduardo</span>
+            Hola, soy <span className="gradient-text">Jorge</span>
             <br />
             Cuellar Velásquez
           </h1>
