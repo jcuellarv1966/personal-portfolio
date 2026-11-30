@@ -18,7 +18,7 @@ export default function Footer() {
           </nav>
         </div>
         <p className="mt-7 border-t border-white/10 pt-5 text-center text-xs text-muted">
-          © {new Date().getFullYear()} Jorge Eduardo Cuellar Velásquez · Chimbote, Perú
+          © {new Date().getFullYear()} Jorge Eduardo Cuellar Velásquez · Nuevo Chimbote, Perú
         </p>
       </div>
     </footer>

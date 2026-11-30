@@ -2,7 +2,7 @@ export const profile = {
   name: 'Jorge Eduardo Cuellar Velásquez',
   shortName: 'Jorge Cuellar',
   role: 'Técnico en Computación e Informática · Especialista en sistemas, docencia tecnológica y soluciones digitales',
-  location: 'Chimbote, Ancash - Perú',
+  location: 'Nuevo Chimbote, Ancash - Perú',
   whatsapp: '+51961862207',
   phone: '+51961862207',
   github: 'https://github.com/jcuellarv1966',
@@ -21,7 +21,7 @@ export const highlights = [
 export const personalInfo = [
   ['Nombre completo', 'Jorge Eduardo Cuellar Velásquez'],
   ['Especialidad', 'Computación e Informática'],
-  ['Ubicación', 'Chimbote, Ancash - Perú'],
+  ['Ubicación', 'Nuevo Chimbote, Ancash - Perú'],
   ['Experiencia', '24 años'],
   ['Idioma', 'Español'],
 ];
