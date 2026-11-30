@@ -54,7 +54,7 @@ export default function Stats() {
         {stats.map((stat, index) => (
           <div
             key={stat.label}
-            className={`reveal duration-1000 ease-[cubic-bezier(0.16,1,0.3,1)] ${['delay-100', 'delay-200', 'delay-300', 'delay-500'][index % 4]} px-4 py-8 text-center sm:py-9 ${
+            className={`reveal duration-[1400ms] ease-[cubic-bezier(0.16,1,0.3,1)] ${['delay-150', 'delay-300', 'delay-500', 'delay-700'][index % 4]} px-4 py-8 text-center sm:py-9 ${
               index < 2 ? 'border-b border-white/10 sm:border-b-0' : ''
             } ${index % 2 === 0 ? 'border-r border-white/10 sm:border-r' : ''} ${index === 1 || index === 3 ? 'sm:border-r-0' : ''}`}
           >

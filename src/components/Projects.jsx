@@ -61,7 +61,7 @@ export default function Projects() {
               <article
                 key={project.number}
                 tabIndex="0"
-                className={`reveal group relative overflow-hidden rounded-2xl border border-white/10 bg-surface p-7 duration-1000 ease-[cubic-bezier(0.16,1,0.3,1)] transition-all hover:-translate-y-1.5 hover:border-blue-500/50 hover:shadow-xl focus:outline-none focus-within:ring-2 focus-within:ring-blue-500 ${['delay-100', 'delay-200', 'delay-300', 'delay-500'][index % 4]} sm:p-8`}
+                className={`reveal group relative overflow-hidden rounded-2xl border border-white/10 bg-surface p-7 duration-[1400ms] ease-[cubic-bezier(0.16,1,0.3,1)] transition-all hover:-translate-y-1.5 hover:border-blue-500/50 hover:shadow-xl focus:outline-none focus-within:ring-2 focus-within:ring-blue-500 ${['delay-150', 'delay-300', 'delay-500', 'delay-700'][index % 4]} sm:p-8`}
               >
                 <div
                   className="pointer-events-none absolute inset-0 bg-cover bg-center opacity-70 transition-all duration-500 ease-in-out group-hover:scale-105 group-hover:opacity-85"

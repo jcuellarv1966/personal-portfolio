@@ -18,7 +18,7 @@ export default function Skills() {
             <article
               key={group.title}
               tabIndex="0"
-              className={`reveal group relative overflow-hidden rounded-2xl border p-7 duration-1000 ease-[cubic-bezier(0.16,1,0.3,1)] hover:-translate-y-1.5 hover:border-blue-500/50 hover:shadow-xl focus:outline-none focus-within:ring-2 focus-within:ring-blue-500 ${['delay-100', 'delay-200', 'delay-300', 'delay-500'][index % 4]} transition-all ${
+              className={`reveal group relative overflow-hidden rounded-2xl border p-7 duration-[1400ms] ease-[cubic-bezier(0.16,1,0.3,1)] hover:-translate-y-1.5 hover:border-blue-500/50 hover:shadow-xl focus:outline-none focus-within:ring-2 focus-within:ring-blue-500 ${['delay-150', 'delay-300', 'delay-500', 'delay-700'][index % 4]} transition-all ${
                 group.quote
                   ? 'border-blue-500/30 bg-gradient-to-br from-accent/[0.09] to-brand/[0.08]'
                   : 'border-white/10 bg-surface'
