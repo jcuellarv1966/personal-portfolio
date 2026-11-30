@@ -1,7 +1,7 @@
 export const profile = {
   name: 'Jorge Eduardo Cuellar Velásquez',
   shortName: 'Jorge Cuellar',
-  role: 'Técnico en Computación e Informática · Especialista en sistemas, docencia tecnológica y soluciones digitales',
+  role: 'Técnico en Computación e Informática · Desarrollador Full Stack usando herramientas de Inteligencia Artificial',
   location: 'Nuevo Chimbote, Ancash - Perú',
   whatsapp: '+51961862207',
   phone: '+51961862207',
