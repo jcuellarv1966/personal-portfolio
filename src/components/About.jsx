@@ -25,8 +25,8 @@ export default function About() {
             </p>
 
             <div className="mt-8 grid gap-4 sm:grid-cols-2">
-              {highlights.map((item) => (
-                <div key={item.title} tabIndex="0" className="group flex items-start gap-3 rounded-2xl border border-white/10 bg-surface p-4 transition-all duration-300 ease-in-out hover:-translate-y-1.5 hover:border-blue-500/50 hover:shadow-xl focus:outline-none focus-within:ring-2 focus-within:ring-blue-500">
+              {highlights.map((item, index) => (
+                <div key={item.title} tabIndex="0" className={`reveal group flex items-start gap-3 rounded-2xl border border-white/10 bg-surface p-4 transition-all duration-700 ease-out hover:-translate-y-1.5 hover:border-blue-500/50 hover:shadow-xl focus:outline-none focus-within:ring-2 focus-within:ring-blue-500 ${['delay-75', 'delay-150', 'delay-200', 'delay-300'][index % 4]}`}>
                   <span className="text-xl leading-tight">{item.icon}</span>
                   <div>
                     <strong className="block text-[13.5px] transition-colors duration-200 group-hover:text-blue-400">{item.title}</strong>

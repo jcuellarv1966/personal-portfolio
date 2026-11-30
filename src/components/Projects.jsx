@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import SectionHeading from './SectionHeading.jsx';
+import { useReveal } from '../hooks/useReveal.js';
 import { profile, projects } from '../data.js';
 
 const tabs = [
@@ -13,6 +14,7 @@ const tabs = [
 
 export default function Projects() {
   const [activeTab, setActiveTab] = useState('Todos');
+  useReveal('#proyectos article.reveal', [activeTab]);
 
   const active = tabs.find((tab) => tab.tech === activeTab) ?? tabs[0];
   const items = activeTab === 'Todos' ? projects : projects.filter((project) => project.tech === activeTab);
@@ -55,11 +57,11 @@ export default function Projects() {
           </div>
 
           <div className="grid gap-5 md:grid-cols-2">
-            {items.map((project) => (
+            {items.map((project, index) => (
               <article
                 key={project.number}
                 tabIndex="0"
-                className="group relative overflow-hidden rounded-2xl border border-white/10 bg-surface p-7 transition-all duration-300 ease-in-out hover:-translate-y-1.5 hover:border-blue-500/50 hover:shadow-xl focus:outline-none focus-within:ring-2 focus-within:ring-blue-500 sm:p-8"
+                className={`reveal group relative overflow-hidden rounded-2xl border border-white/10 bg-surface p-7 duration-700 ease-out transition-all hover:-translate-y-1.5 hover:border-blue-500/50 hover:shadow-xl focus:outline-none focus-within:ring-2 focus-within:ring-blue-500 ${['delay-75', 'delay-150', 'delay-200', 'delay-300'][index % 4]} sm:p-8`}
               >
                 <div
                   className="pointer-events-none absolute inset-0 bg-cover bg-center opacity-70 transition-all duration-500 ease-in-out group-hover:scale-105 group-hover:opacity-85"

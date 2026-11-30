@@ -14,11 +14,11 @@ export default function Skills() {
         />
 
         <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
-          {skillGroups.map((group) => (
+          {skillGroups.map((group, index) => (
             <article
               key={group.title}
               tabIndex="0"
-              className={`reveal group relative overflow-hidden rounded-2xl border p-7 transition-all duration-300 ease-in-out hover:-translate-y-1.5 hover:border-blue-500/50 hover:shadow-xl focus:outline-none focus-within:ring-2 focus-within:ring-blue-500 ${
+              className={`reveal group relative overflow-hidden rounded-2xl border p-7 duration-700 ease-out hover:-translate-y-1.5 hover:border-blue-500/50 hover:shadow-xl focus:outline-none focus-within:ring-2 focus-within:ring-blue-500 ${['delay-75', 'delay-150', 'delay-200', 'delay-300'][index % 4]} transition-all ${
                 group.quote
                   ? 'border-blue-500/30 bg-gradient-to-br from-accent/[0.09] to-brand/[0.08]'
                   : 'border-white/10 bg-surface'

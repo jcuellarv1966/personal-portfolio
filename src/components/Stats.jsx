@@ -50,11 +50,11 @@ function Counter({ target }) {
 export default function Stats() {
   return (
     <section className="border-y border-white/10 bg-white/[0.015]" aria-label="Resumen profesional">
-      <div className="container-x reveal grid grid-cols-2 sm:grid-cols-4">
+      <div className="container-x grid grid-cols-2 sm:grid-cols-4">
         {stats.map((stat, index) => (
           <div
             key={stat.label}
-            className={`px-4 py-8 text-center sm:py-9 ${
+            className={`reveal duration-700 ease-out ${['delay-75', 'delay-150', 'delay-200', 'delay-300'][index % 4]} px-4 py-8 text-center sm:py-9 ${
               index < 2 ? 'border-b border-white/10 sm:border-b-0' : ''
             } ${index % 2 === 0 ? 'border-r border-white/10 sm:border-r' : ''} ${index === 1 || index === 3 ? 'sm:border-r-0' : ''}`}
           >

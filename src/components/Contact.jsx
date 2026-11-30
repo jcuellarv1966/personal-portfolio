@@ -39,20 +39,20 @@ export default function Contact() {
         />
 
         <div className="grid items-start gap-11 lg:grid-cols-[0.9fr_1.1fr] lg:gap-[46px]">
-          <div className="reveal grid gap-3.5">
-            <div tabIndex="0" className="group flex items-center gap-4 rounded-2xl border border-white/10 bg-surface px-5 py-4 transition-all duration-300 ease-in-out hover:-translate-y-1.5 hover:border-blue-500/50 hover:shadow-xl focus:outline-none focus-within:ring-2 focus-within:ring-blue-500">
+          <div className="grid gap-3.5">
+            <div tabIndex="0" className="reveal group flex delay-75 items-center gap-4 rounded-2xl border border-white/10 bg-surface px-5 py-4 transition-all duration-700 ease-out hover:-translate-y-1.5 hover:border-blue-500/50 hover:shadow-xl focus:outline-none focus-within:ring-2 focus-within:ring-blue-500">
               <span className="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-brand/15 text-xl">📍</span>
               <div><h3 className="text-[13px] font-semibold text-muted transition-colors duration-200 group-hover:text-blue-400">Ubicación</h3><p className="text-sm font-medium">{profile.location}</p></div>
             </div>
-            <div tabIndex="0" className="group flex items-center gap-4 rounded-2xl border border-white/10 bg-surface px-5 py-4 transition-all duration-300 ease-in-out hover:-translate-y-1.5 hover:border-blue-500/50 hover:shadow-xl focus:outline-none focus-within:ring-2 focus-within:ring-blue-500">
+            <div tabIndex="0" className="reveal group flex delay-150 items-center gap-4 rounded-2xl border border-white/10 bg-surface px-5 py-4 transition-all duration-700 ease-out hover:-translate-y-1.5 hover:border-blue-500/50 hover:shadow-xl focus:outline-none focus-within:ring-2 focus-within:ring-blue-500">
               <span className="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-brand/15 text-xl">💬</span>
               <div><h3 className="text-[13px] font-semibold text-muted transition-colors duration-200 group-hover:text-blue-400">WhatsApp</h3><p className="text-sm font-medium"><a href={`https://wa.me/${profile.whatsapp}`} target="_blank" rel="noreferrer" className="cursor-pointer transition-colors duration-200 hover:text-blue-400 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500">+51 961 862 207</a></p></div>
             </div>
-            <div tabIndex="0" className="group flex items-center gap-4 rounded-2xl border border-white/10 bg-surface px-5 py-4 transition-all duration-300 ease-in-out hover:-translate-y-1.5 hover:border-blue-500/50 hover:shadow-xl focus:outline-none focus-within:ring-2 focus-within:ring-blue-500">
+            <div tabIndex="0" className="reveal group flex delay-200 items-center gap-4 rounded-2xl border border-white/10 bg-surface px-5 py-4 transition-all duration-700 ease-out hover:-translate-y-1.5 hover:border-blue-500/50 hover:shadow-xl focus:outline-none focus-within:ring-2 focus-within:ring-blue-500">
               <span className="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-brand/15 text-xl">📞</span>
               <div><h3 className="text-[13px] font-semibold text-muted transition-colors duration-200 group-hover:text-blue-400">Celular</h3><p className="text-sm font-medium"><a href={`tel:+${profile.phone}`} className="cursor-pointer transition-colors duration-200 hover:text-blue-400 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500">+51 961 862 207</a></p></div>
             </div>
-            <div tabIndex="0" className="group flex items-center gap-4 rounded-2xl border border-white/10 bg-surface px-5 py-4 transition-all duration-300 ease-in-out hover:-translate-y-1.5 hover:border-blue-500/50 hover:shadow-xl focus:outline-none focus-within:ring-2 focus-within:ring-blue-500">
+            <div tabIndex="0" className="reveal group flex delay-300 items-center gap-4 rounded-2xl border border-white/10 bg-surface px-5 py-4 transition-all duration-700 ease-out hover:-translate-y-1.5 hover:border-blue-500/50 hover:shadow-xl focus:outline-none focus-within:ring-2 focus-within:ring-blue-500">
               <span className="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-brand/15 text-xl">✉️</span>
               <div><h3 className="text-[13px] font-semibold text-muted transition-colors duration-200 group-hover:text-blue-400">Correo</h3><p className="text-sm font-medium">Solicítalo al contactarme por WhatsApp</p></div>
             </div>

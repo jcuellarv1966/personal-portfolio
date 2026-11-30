@@ -13,11 +13,11 @@ export default function Education() {
         />
 
         <div className="grid gap-[18px] sm:grid-cols-2 lg:grid-cols-3">
-          {education.map((item) => (
+          {education.map((item, index) => (
             <article
               key={`${item.year}-${item.title}`}
               tabIndex="0"
-              className={`reveal group rounded-2xl border p-6 transition-all duration-300 ease-in-out hover:-translate-y-1.5 hover:border-blue-500/50 hover:shadow-xl focus:outline-none focus-within:ring-2 focus-within:ring-blue-500 ${
+              className={`reveal group rounded-2xl border p-6 duration-700 ease-out hover:-translate-y-1.5 hover:border-blue-500/50 hover:shadow-xl focus:outline-none focus-within:ring-2 focus-within:ring-blue-500 ${['delay-75', 'delay-150', 'delay-200', 'delay-300'][index % 4]} transition-all ${
                 item.main
                   ? 'border-blue-500/30 bg-gradient-to-r from-brand/[0.14] to-accent/[0.06] sm:col-span-2 lg:col-span-3'
                   : 'border-white/10 bg-surface'
