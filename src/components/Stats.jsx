@@ -1,12 +1,12 @@
 import { useEffect, useRef, useState } from 'react';
 
 const stats = [
-  { target: 3, label: 'sistemas desarrollados' },
-  { target: 6, label: '+ instituciones donde dictó clases' },
-  { target: 8, label: '+ organizaciones trabajadas' },
+  { target: 9, label: 'sistemas desarrollados', display: '09' },
+  { target: 6, label: '+ instituciones donde dictó clases', display: '06' },
+  { target: 8, label: '+ organizaciones trabajadas', display: '08' },
 ];
 
-function Counter({ target }) {
+function Counter({ target, display }) {
   const [value, setValue] = useState(0);
   const ref = useRef(null);
 
@@ -43,7 +43,9 @@ function Counter({ target }) {
     return () => observer.disconnect();
   }, [target]);
 
-  return <strong ref={ref} className="block bg-gradient-to-r from-[#818cf8] to-accent bg-clip-text font-display text-[clamp(30px,4vw,40px)] leading-none text-transparent">{value}</strong>;
+  const formattedValue = display && value === target ? display : value;
+
+  return <strong ref={ref} className="block bg-gradient-to-r from-[#818cf8] to-accent bg-clip-text font-display text-[clamp(30px,4vw,40px)] leading-none text-transparent">{formattedValue}</strong>;
 }
 
 export default function Stats() {
@@ -57,7 +59,7 @@ export default function Stats() {
               index < 2 ? 'border-b border-white/10 sm:border-b-0' : ''
             } ${index % 2 === 0 ? 'border-r border-white/10 sm:border-r' : ''} ${index === 1 || index === 3 ? 'sm:border-r-0' : ''}`}
           >
-            <Counter target={stat.target} />
+            <Counter target={stat.target} display={stat.display} />
             <span className="mt-2 block text-[12.5px] text-muted">{stat.label}</span>
           </div>
         ))}
