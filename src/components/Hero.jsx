@@ -2,10 +2,10 @@ import Icon from './Icon.jsx';
 import { profile } from '../data.js';
 
 const checks = [
-  'Desarrollo de sistemas informáticos',
-  'Docencia y formación tecnológica',
-  'AutoCAD, MS Project y S-10',
+  'Full Satck Developer con herramientas de Vibe Coding',
+  'JavaScript, TypeScript, Python, React/Vite, SQL, MongoDB, Supabase',
   'Inteligencia artificial local (Ollama, LangChain)',
+  'Docencia y formación tecnológica',
 ];
 
 export default function Hero() {
@@ -29,7 +29,7 @@ export default function Hero() {
           </h1>
           <p className="mt-5 text-[clamp(16px,2vw,19px)] font-semibold text-[#c7d2e8]">{profile.role}</p>
           <p className="mt-4 max-w-[600px] text-[15.5px] text-muted">
-            Con <strong className="text-ink">24 años de experiencia</strong> desarrollando sistemas de apoyo a la gerencia, impartiendo formación en tecnología y gestionando proyectos técnicos y administrativos en el Perú.
+            Desarrollando sistemas de apoyo a la gerencia, impartiendo formación en tecnología y gestionando proyectos técnicos y administrativos en el Perú.
           </p>
 
           <div className="mt-9 flex flex-wrap gap-3.5">
@@ -43,7 +43,6 @@ export default function Hero() {
 
           <div className="mt-8 flex flex-col gap-3 text-[13.5px] text-muted sm:flex-row sm:gap-6">
             <span className="inline-flex items-center gap-2"><Icon name="pin" className="h-4 w-4 text-accent" /> {profile.location}</span>
-            <span className="inline-flex items-center gap-2"><Icon name="clock" className="h-4 w-4 text-accent" /> 24+ años de experiencia</span>
           </div>
         </div>
 

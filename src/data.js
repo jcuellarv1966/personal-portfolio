@@ -2,7 +2,7 @@ export const profile = {
   name: 'Jorge Eduardo Cuellar Velásquez',
   shortName: 'Jorge Cuellar',
   role: 'Técnico en Computación e Informática · Desarrollador Full Stack usando herramientas de Inteligencia Artificial',
-  location: 'Nuevo Chimbote, Ancash - Perú',
+  location: 'Lima - Perú',
   whatsapp: '+51961862207',
   phone: '+51961862207',
   github: 'https://github.com/jcuellarv1966',
@@ -21,8 +21,7 @@ export const highlights = [
 export const personalInfo = [
   ['Nombre completo', 'Jorge Eduardo Cuellar Velásquez'],
   ['Especialidad', 'Computación e Informática'],
-  ['Ubicación', 'Nuevo Chimbote, Ancash - Perú'],
-  ['Experiencia', '24 años'],
+  ['Ubicación', 'Lima - Perú'],
   ['Idiomas', 'Español, Inglés'],
 ];
 
@@ -181,17 +180,6 @@ export const projects = [
   {
     number: '01',
     year: 'GitHub',
-    title: 'Portafolio Personal',
-    client: 'React · Vite · Tailwind CSS',
-    text: 'Sitio web profesional publicado con Docker y Nginx en un VPS con Dokploy, con despliegue automático desde GitHub.',
-    tags: ['React', 'Vite', 'Tailwind CSS', 'Dokploy'],
-    tech: 'React + Vite',
-    image: './images/react.jpg',
-    link: `${profile.github}/personal-portfolio`,
-  },
-  {
-    number: '02',
-    year: 'GitHub',
     title: 'App Finance',
     client: 'React · Vite',
     text: 'Aplicación para gestionar finanzas personales de forma práctica y organizada.',
@@ -201,7 +189,7 @@ export const projects = [
     link: `${profile.github}/app-finance`,
   },
   {
-    number: '03',
+    number: '02',
     year: 'GitHub',
     title: 'E-commerce Agroexportaciones',
     client: 'JavaScript · Ancash, Perú',
@@ -212,7 +200,7 @@ export const projects = [
     link: `${profile.github}/ecommerce-productos-agroexportaciones`,
   },
   {
-    number: '04',
+    number: '03',
     year: 'GitHub',
     title: 'Educa Digital',
     client: 'React · Vite',
@@ -223,7 +211,7 @@ export const projects = [
     link: `${profile.github}/educa-digital_web-site`,
   },
   {
-    number: '05',
+    number: '04',
     year: 'GitHub',
     title: 'Landing Page Edificio Orion',
     client: 'CSS',
@@ -234,7 +222,7 @@ export const projects = [
     link: `${profile.github}/landing-page-edificio-orion`,
   },
   {
-    number: '06',
+    number: '05',
     year: 'GitHub',
     title: 'Orión Finance Assets',
     client: 'TypeScript',
@@ -245,7 +233,7 @@ export const projects = [
     link: `${profile.github}/orion-finance-assets`,
   },
   {
-    number: '07',
+    number: '06',
     year: 'GitHub',
     title: 'SysTecData',
     client: 'React · Vite · Tailwind · Supabase',
@@ -256,7 +244,7 @@ export const projects = [
     link: `${profile.github}/tecdata-sistema-integral`,
   },
   {
-    number: '08',
+    number: '07',
     year: '1992',
     title: 'Sistema de Apoyo a la Gerencia',
     client: 'Agroindustrial Chiclín S.A.',
@@ -266,7 +254,7 @@ export const projects = [
     image: './images/analytics.jpg',
   },
   {
-    number: '09',
+    number: '08',
     year: '1993',
     title: 'Sistema de Registro Académico',
     client: 'C.E.P. Pedro Nolasco',
@@ -276,7 +264,7 @@ export const projects = [
     image: './images/academic.jpg',
   },
   {
-    number: '10',
+    number: '09',
     year: '1998',
     title: 'Sistema de Control Comercial',
     client: 'S&L Representaciones Médicas S.R.Ltda.',

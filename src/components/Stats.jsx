@@ -1,7 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 
 const stats = [
-  { target: 24, label: '+ años de experiencia' },
   { target: 3, label: 'sistemas desarrollados' },
   { target: 6, label: '+ instituciones donde dictó clases' },
   { target: 8, label: '+ organizaciones trabajadas' },
